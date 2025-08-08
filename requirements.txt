@@ -1,0 +1,40 @@
+# Core dependencies
+streamlit==1.28.1
+pandas==2.1.3
+numpy==1.24.3
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# Vector database and embeddings
+chromadb==0.4.18
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+huggingface-hub==0.16.4
+
+# LLM and text processing
+groq==0.4.2
+transformers==4.35.2
+torch==2.1.1
+
+# Data processing and storage
+pyarrow==14.0.2
+python-dotenv==1.0.0
+
+# Text processing
+nltk==3.8.1
+spacy==3.7.2
+python-dateutil==2.8.2
+
+# Configuration and utilities
+pydantic==2.5.0
+pydantic-settings==2.1.0
+loguru==0.7.2
+
+# SEC API
+sec-api==1.0.32
+
+# Development and testing
+pytest==7.4.3
+black==23.11.0
+isort==5.12.0 
